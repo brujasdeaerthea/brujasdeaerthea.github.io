@@ -600,6 +600,25 @@ footer a:hover{color:var(--plata)}
           </div>
         </div>
 
+        <!-- Captcha de Brevo (reCAPTCHA «No soy un robot») contra altas falsas de bots, 12 dic 2026 -->
+        <div style="padding: 8px 0;">
+          <div class="sib-captcha sib-form-block">
+            <div class="form__entry entry_block">
+              <div class="form__label-row " style="display:flex; justify-content:center;">
+                <script>
+                  function handleCaptchaResponse() {
+                    var event = new Event('captchaChange');
+                    document.getElementById('sib-captcha').dispatchEvent(event);
+                  }
+                </script>
+                <div class="g-recaptcha sib-visible-recaptcha" id="sib-captcha" data-sitekey="43rth34" data-callback="handleCaptchaResponse" style="direction:ltr"></div>
+              </div>
+              <div id="sib-field-captcha-error" class="entry__error entry__error--primary" style="font-family:Helvetica, sans-serif; font-size:16px; text-align:left; color:#661d1d; background-color:#ffeded; border-color:#ff4949; border-radius:3px;">
+              </div>
+            </div>
+          </div>
+        </div>
+
         <div style="padding: 8px 0;">
 
 
@@ -678,6 +697,7 @@ footer a:hover{color:var(--plata)}
 
 
 <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
+<script src="https://www.google.com/recaptcha/api.js?hl=es" async defer></script>
 
 
 
